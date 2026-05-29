@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is the best gaming laptop under 100000?",
+    "expected_ground_truth": "We have some great options! For example, the Lenovo Lenovo Model 2 with an RTX GPU."
+  },
+  {
+    "question": "I want a laptop for playing GTA 5 with 32GB RAM",
+    "expected_ground_truth": "For heavy gaming with 32GB RAM, I recommend looking at models with dedicated RTX GPUs like our gaming series."
+  },
+  {
+    "question": "College student here, need a lightweight laptop with good battery.",
+    "expected_ground_truth": "I highly recommend the HP HP Model 3! It gives up to 6 hours of battery life."
+  },
+  {
+    "question": "Do you have any laptops under 50000?",
+    "expected_ground_truth": "Yes sir! We have options like the Lenovo Lenovo Model 2 for \u20b949076."
+  },
+  {
+    "question": "Do you sell MacBooks or Apple products?",
+    "expected_ground_truth": "I could not find that information in the store inventory."
+  },
+  {
+    "question": "I need a laptop for exactly 10,000 rupees.",
+    "expected_ground_truth": "I could not find that information in the store inventory."
+  }
+]

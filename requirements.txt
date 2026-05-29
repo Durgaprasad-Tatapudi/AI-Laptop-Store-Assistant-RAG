@@ -1,0 +1,12 @@
+streamlit
+langchain
+pinecone
+sentence-transformers
+pandas
+python-dotenv
+langchain-google-genai
+langchain-community
+ragas
+langsmith
+datasets
+tiktoken
